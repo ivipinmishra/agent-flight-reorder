@@ -1,0 +1,15 @@
+{
+  "run_id": "run_A2938",
+  "goal": "Change reservation",
+  "agent": "travel-agent",
+  "steps": [
+    "USER_GOAL",
+    "DECISION",
+    "TOOLS_CONSIDERED",
+    "TOOL_SELECTED",
+    "PERMISSION_CHECK",
+    "ACTION",
+    "RESULT",
+    "EVALUATION"
+  ]
+}

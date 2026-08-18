@@ -1,6 +1,6 @@
 # Agent Flight Recorder — Implementation Plan
 
-**Status:** Draft for approval. No application code until this plan is accepted.
+**Status:** Approved. V1 implementation in progress.
 
 **Product one-liner:** A black box recorder for AI agents — reconstruct *why* an agent acted, from structured evidence the application chose to emit.
 
@@ -24,7 +24,7 @@ If we cannot answer *“why this action?”* from stored evidence, we have built
 
 **Recommendation:** Ship a lean V1 around that record (ingest → persist → reconstruct → explain → inspect). Cut or defer everything that does not improve that loop.
 
-**Do not implement until this plan is approved.** After approval, implement only the increments in §16, without silently expanding architecture.
+**Do not silently expand architecture.** After approval, implement only the increments in §16.
 
 ---
 
@@ -802,7 +802,8 @@ Do not start these until approved. After **each** increment: tests, lint, typech
 
 | Increment | Date | Notes |
 |---|---|---|
-| Plan | 2026-08-18 | Spec review; V1 cut; awaiting approval |
+| Plan | 2026-08-18 | Spec review; V1 cut; approved |
+| 1–12 | 2026-08-18 | Implemented V1 per this plan: ingest, SDK, timeline, explain, redaction, metrics, dashboard, demo, correlation IDs, Compose/CI, docs |
 
 ---
 
